@@ -1,1 +1,1 @@
-[[uh-banner.png|align=center]]
+![](https://github.com/unknown-horizons/unknown-horizons/wiki/uh-banner.png)
