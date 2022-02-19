@@ -1,1 +1,1 @@
-[[uh-banner.png|align=center]]
+[[https://raw.githubusercontent.com/wiki/unknown-horizons/unknown-horizons/uh-banner.png|align=center]]

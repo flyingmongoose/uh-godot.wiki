@@ -1,1 +1,0 @@
-https://github.com/unknown-horizons/unknown-horizons/wiki/uh-banner.png
