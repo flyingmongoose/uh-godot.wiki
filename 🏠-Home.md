@@ -30,6 +30,25 @@ Buildings can be rotated by 4 angles, units by 8.
 
 Most (if not all) existing entities from the original UH have got equivalent classes in Godot already with basic behavior or animations (to be able to place them on the map and look nice), but are not interactable as of now.
 
+## GUI
+
+Most of the graphical interaction with objects on the map happens through tab widgets which are basically context based action menus for whatever object is currently selected, and also for common purposes like a build menu.
+
+Each widget consists of various buttons or more complex designed views usually providing a combination of **status info** and **possible actions** for a particular context.
+
+It also can have multiple pages which are toggled/cycled through "switches" - the side buttons - next to the widget. This allows for a more modular approach as one page from a widget can be reused in another one that has to provide a similar function.
+```
+TabWidgets (Assets/UI/Scenes/TabWidgets)
+|
+--Buttons -> All buttons resuable for any widget
+|
+--Switches -> The side buttons to switch from one widget view to another
+|
+--ViewComponents -> Pre-made components to be used for compositing widgets with similar tasks
+|
+--Views -> Complete views to be reused across several widgets (like the city overview for warehouse, storage and townsquare)
+```
+
 ## Current buildings
 
 <https://unknown-horizons.readthedocs.io/en/latest/buildings.html>
