@@ -2,6 +2,8 @@
 
 ***Since the document originated from MediaWiki pages, the layout may be broken here and there and will be fixed eventually as time goes by.***
 
+**⚠️EDIT 17/07/2020: For better accessibilty, the Design Document is currently being migrated to a new external wiki.⚠️**
+
 # Overview
 
 The Unknown Horizons project aims at creating a free and open source realtime economy simulation with strategy elements in an isometric 2D engine loosely oriented towards Sunflowers' Anno / A.D. series.
