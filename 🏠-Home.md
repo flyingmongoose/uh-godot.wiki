@@ -52,3 +52,7 @@ TabWidgets (Assets/UI/Scenes/TabWidgets)
 ## Current buildings
 
 <https://unknown-horizons.readthedocs.io/en/latest/buildings.html>
+
+## Map Documentation
+
+- [[🗺️ Community Maps]]
